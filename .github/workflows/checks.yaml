@@ -33,7 +33,7 @@ jobs:
           cache-dependency-path: '**/go.sum'
 
       - name: Check go versions
-        uses: conforma/github-workflows/golang-version-check@e81001eba1e1c1e584159a4cead5e8b131f1d999 # main
+        uses: conforma/github-workflows/golang-version-check@8c5fb413e915fff685401ef21c4e309ecf130f7d # main
 
       - name: Build all
         run: make all
